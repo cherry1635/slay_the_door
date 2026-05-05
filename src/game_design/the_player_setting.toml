@@ -1,0 +1,7 @@
+
+
+[player]
+role = "the_silent"
+max_hp = 70
+current_hp = 69
+current_gold = 14

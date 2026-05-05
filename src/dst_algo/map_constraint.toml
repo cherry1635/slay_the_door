@@ -1,0 +1,13 @@
+
+# Unknown
+# Merchant
+# Treasure
+# Rest
+# Enemy
+# Elite
+boss = "spider"
+merchant.num_range = [3, 5]
+max_node_each_layer = 6
+dag_layer.node_num_range = [2, 6]
+treasure_range = [3, 5]
+# 确保Elite和Rest和Treasure是均匀分布的，也就是说他们大概率是分散分布的，就是随便走一条路径都有可能撞到他们

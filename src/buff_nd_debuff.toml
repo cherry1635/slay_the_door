@@ -1,0 +1,21 @@
+
+[debuff.default_values]
+weak = 0.25
+vulnerable = 0.5
+
+
+[card_sample_space]
+cardflow_effect = ["Exhaust", "Discard", "Retain", "Inntate"]
+nonliteral_card.type = ["moving", # a card maybe have more effect like draw, 
+"role_attack", "role_defend", 
+"external_buff", 
+"direct_dmg"]
+nonliteral_card.buff = ["weak", "vulnerable"]
+
+
+
+[[card]]
+nonliteral_card.type = "external_buff"
+[card.external_buff]
+obj_applied = "other_card"  # "the_role", ""
+obj_name = ""

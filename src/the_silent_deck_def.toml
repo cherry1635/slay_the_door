@@ -1,0 +1,56 @@
+
+
+[[card]]
+name = "Strike"
+cost = 1
+unique_literal_card_type = "Attack"
+effects = [
+  { type = "attack", value = 6 },
+]
+
+[[card]]
+name = "Defend"
+cost = 1
+unique_literal_card_type = "Skill"
+effects = [
+  { type = "defend", value = 5 },
+]
+# effects = [
+#   { type = "buff_card", target = "player", field = "block", value = 5 },
+# ] 
+
+[[card]]
+name = "Neutralize"
+cost = 0
+unique_literal_card_type = "Attack"
+effects = [
+  { type = "attack", value = 3 },
+  { type = "debuff", name = "weak", applied_turn_num = 1 },
+]
+
+[[card]]
+name = "Shiv"
+cost = 0
+unique_literal_card_type = "Attack"
+effects = [
+  { type = "attack", value = 4 },
+  { type = "exhaust" },
+] 
+
+[[card]]
+name = "Accuracy"
+cost = 1
+unique_literal_card_type = "Power"
+effects = [
+  { type = "buff_card", target = "Shiv", field = "attack", value = 4 },
+] 
+
+
+
+[[card]]
+name = "Prepared"
+unique_literal_card_type = "Skill"
+effects = [
+  { type = "draw", value = 1 },
+  { type = "discard", value = 1 },
+]
